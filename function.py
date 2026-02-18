@@ -3,7 +3,7 @@ def calculate_average(numbers):
     for n in numbers:
         total += n
     # BUG: variable name typo (count vs counts)
-    return total / count
+    return total / counts
 
 
 data = [10, 20, 30, 40]
