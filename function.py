@@ -5,7 +5,6 @@ def calculate_average(numbers):
     # BUG: variable name typo (count vs counts)
     return total / counts
 
-
 data = [10, 20, 30, 40]
 counts = len(data)
 
